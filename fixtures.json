@@ -1,0 +1,38 @@
+{
+  "documents": [
+    {
+      "document": "SYN-QA-01", "revision": 1, "status": "approved", "start": "2025-01-01", "end": "2026-04-01",
+      "clauses": {
+        "3.1": {"answer": "文控专员", "quote": "培训记录由文控专员归档。"},
+        "3.2": {"answer": "T-01", "quote": "培训复核使用 T-01 模板。"}
+      }
+    },
+    {
+      "document": "SYN-QA-01", "revision": 2, "status": "approved", "start": "2026-04-01", "end": null,
+      "clauses": {
+        "3.1": {"answer": "培训管理员", "quote": "培训记录由培训管理员归档。"}
+      }
+    },
+    {
+      "document": "SYN-QA-01", "revision": 3, "status": "draft", "start": "2026-11-01", "end": null,
+      "clauses": {
+        "3.1": {"answer": "项目秘书", "quote": "培训记录拟由项目秘书归档。"},
+        "3.2": {"answer": "T-03", "quote": "培训复核拟使用 T-03 模板。"}
+      }
+    },
+    {
+      "document": "SYN-QA-02", "revision": 1, "status": "approved", "start": "2026-01-01", "end": null,
+      "clauses": {
+        "3.1": {"answer": "文件管理员", "quote": "模板换版记录由文件管理员归档。"}
+      }
+    }
+  ],
+  "cases": [
+    {"document": "SYN-QA-01", "date": "2026-03-31", "clause": "3.1", "question": "谁负责归档培训记录？", "expected_revision": 1, "expected_answer": "文控专员"},
+    {"document": "SYN-QA-01", "date": "2026-04-01", "clause": "3.1", "question": "谁负责归档培训记录？", "expected_revision": 2, "expected_answer": "培训管理员"},
+    {"document": "SYN-QA-01", "date": "2026-11-05", "clause": "3.1", "question": "谁负责归档培训记录？", "expected_revision": 2, "expected_answer": "培训管理员"},
+    {"document": "SYN-QA-01", "date": "2026-03-31", "clause": "3.2", "question": "培训复核使用什么模板？", "expected_revision": 1, "expected_answer": "T-01"},
+    {"document": "SYN-QA-01", "date": "2026-04-01", "clause": "3.2", "question": "培训复核使用什么模板？", "expected_revision": null, "expected_answer": null},
+    {"document": "SYN-QA-02", "date": "2026-04-01", "clause": "3.1", "question": "谁负责归档模板换版记录？", "expected_revision": 1, "expected_answer": "文件管理员"}
+  ]
+}
