@@ -1,0 +1,26 @@
+{
+  "families": 11,
+  "documents": 62,
+  "questions": 222,
+  "dev_questions": 134,
+  "test_questions": 88,
+  "types": {
+    "clause_removed": 20,
+    "conflict": 2,
+    "cross_doc_same_clause": 20,
+    "draft_distractor": 20,
+    "draft_only_clause": 20,
+    "evidence_gap": 20,
+    "future_draft": 20,
+    "late_current": 20,
+    "multi_clause_joint": 20,
+    "pre_history": 20,
+    "version_boundary": 40
+  },
+  "gold_status": {
+    "answered": 140,
+    "conflict": 2,
+    "insufficient": 80
+  },
+  "multi_clause_questions": 20
+}

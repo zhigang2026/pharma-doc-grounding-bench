@@ -1,0 +1,12 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# 可复跑生成的逐题产物（体积较大，用 bench/run.ps1 重新生成）
+bench/runs/**/*.jsonl
+bench/review/queue-*.jsonl
+
+# 本地临时目录
+.acl-recovery/
+*.log.bak
